@@ -1,0 +1,81 @@
+.nav-link {
+    color: black;
+  }
+  .active-link {
+    color: blue;
+  }
+  .nav-link:hover {
+    color: blue;
+    transition: 0.7s;
+  }
+  .linking {
+    padding-left: 20vh;
+    padding-right: 20vh;
+  }
+  .nav {
+    text-decoration: solid;
+    color: black;
+    padding-left: 25px;
+    cursor: pointer;
+  }
+  .nav:hover {
+    color: blue;
+    transition: 0.7s;
+  }
+  .navigation {
+    text-decoration: solid;
+    color: black;
+    padding-left: 25px;
+    cursor: pointer;
+    padding-right: 3vh;
+  }
+  .navigation:hover {
+    color: blue;
+    transition: 2s;
+  }
+  
+  /* ----------------------------- */
+  /* 🔽 RESPONSIVENESS 🔽 */
+  /* ----------------------------- */
+  @media (max-width: 992px) {
+    .linking {
+      padding-left: 5vh;
+      padding-right: 5vh;
+    }
+  
+    .navbar-nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 15px;
+    }
+  
+    .nav, 
+    .navigation {
+      padding-left: 0;
+      padding-right: 0;
+      display: block;
+      width: 100%;
+    }
+  
+    .button {
+      width: 100%;
+      margin-top: 15px;
+    }
+  
+    .button .btn {
+      width: 100%; /* full width button for mobile */
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .linking {
+      padding-left: 2vh;
+      padding-right: 2vh;
+    }
+  
+    .firstpart img {
+      max-width: 120px; /* smaller logo on very small devices */
+    }
+  }
+  
